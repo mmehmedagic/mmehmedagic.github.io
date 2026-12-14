@@ -1,10 +1,17 @@
 body {
-    background-color: #494949;
+    background-color: #595959;
     color: #D3D3D3;
     margin: 10px;
 }
 
-#photo {
+#photo1 {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 105%;
+}
+
+#photo2 {
     display: block;
     margin-left: auto;
     margin-right: auto;
@@ -14,6 +21,10 @@ body {
 .top {
     padding: 0px !important;
     text-align: center;
+}
+
+.personal-list>ul>li {
+    margin: 5px;
 }
 
 .research-list>ul>li {
